@@ -1,0 +1,2 @@
+[console_scripts]
+privacy-llm-gateway = privacy_llm_gateway.cli:cli
